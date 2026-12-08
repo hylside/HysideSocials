@@ -336,6 +336,21 @@
   .discord-activity { font-size: 13px; color: rgba(255, 255, 255, 0.5); font-weight: 500; display: flex; align-items: center; gap: 4px; }
   .discord-loading { font-size: 12px; color: rgba(255, 255, 255, 0.4); font-style: italic; }
 
+  /* --- OBS OVERLAY FELHÍVÁS --- */
+  .overlay-cta {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 12px 14px; border-radius: 12px; text-decoration: none; color: #fff; text-align: left;
+    background: linear-gradient(135deg, rgba(var(--accent), 0.14), rgba(var(--accent-2), 0.08));
+    border: 1px solid rgba(var(--accent), 0.3);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: var(--custom-cursor-pointer) !important;
+  }
+  .overlay-cta b { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+  .overlay-cta small { display: block; margin-top: 2px; font-size: 11px; color: rgba(255,255,255,0.55); }
+  .overlay-cta svg { width: 14px; height: 14px; flex-shrink: 0; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.5; transition: opacity 0.25s ease, transform 0.25s ease; }
+  .overlay-cta:hover { transform: translateY(-2px); border-color: rgba(var(--accent), 0.6); box-shadow: 0 8px 24px rgba(var(--accent), 0.2); }
+  .overlay-cta:hover svg { opacity: 1; transform: translate(2px, -2px); }
+
   /* --- SPOTIFY KÁRTYA --- */
   .spotify-card {
     display: flex; flex-direction: column; gap: 10px; width: 320px; max-width: calc(100vw - 32px);
@@ -750,6 +765,14 @@
           <div class="discord-content" id="discord-content">
               <div class="discord-loading">Loading...</div>
           </div>
+
+          <a class="overlay-cta" href="https://discord.com/users/939688591381135401" target="_blank" rel="noopener">
+            <span>
+              <b>Need an OBS overlay?</b>
+              <small>DM me on Discord</small>
+            </span>
+            <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
       </div>
 
     </div>
